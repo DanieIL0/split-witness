@@ -1,0 +1,38 @@
+{
+  "samples": [
+    {
+      "id": "tr1",
+      "split": "train",
+      "group": "g1"
+    },
+    {
+      "id": "tr2",
+      "split": "train",
+      "group": "g1",
+      "capture": "c1",
+      "time_ms": 1000
+    },
+    {
+      "id": "te1",
+      "split": "test",
+      "capture": "c1",
+      "time_ms": 1050
+    },
+    {
+      "id": "tr3",
+      "split": "train"
+    },
+    {
+      "id": "te2",
+      "split": "test"
+    }
+  ],
+  "links": [
+    {
+      "a": "tr3",
+      "b": "te2",
+      "kind": "suspect"
+    }
+  ],
+  "embargo_ms": 100
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "split-witness"
+version = "0.1.0"
+description = "Show exactly how training data connects to a frozen test set through duplicates, groups and nearby frames."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/DanieIL0/split-witness"
+
+[project.scripts]
+split-witness = "split_witness.__main__:main"
+
+[tool.setuptools]
+packages = ["split_witness"]
